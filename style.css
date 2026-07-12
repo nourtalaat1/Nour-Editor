@@ -1,0 +1,76 @@
+*{
+        margin:0;
+            padding:0;
+                box-sizing:border-box;
+                    font-family:Arial, sans-serif;
+                    }
+
+                    body{
+                        background:#121212;
+                            color:white;
+                                min-height:100vh;
+                                }
+
+                                header{
+                                    background:#1f1f1f;
+                                        padding:20px;
+                                            text-align:center;
+                                                border-bottom:1px solid #333;
+                                                }
+
+                                                header h1{
+                                                    font-size:32px;
+                                                        color:#00bfff;
+                                                        }
+
+                                                        header p{
+                                                            margin-top:8px;
+                                                                color:#ccc;
+                                                                }
+
+                                                                main{
+                                                                    width:95%;
+                                                                        max-width:1200px;
+                                                                            margin:30px auto;
+                                                                            }
+
+                                                                            .upload-box{
+                                                                                background:#1e1e1e;
+                                                                                    border:2px dashed #444;
+                                                                                        border-radius:15px;
+                                                                                            padding:20px;
+                                                                                                text-align:center;
+                                                                                                }
+
+                                                                                                #upload{
+                                                                                                    margin-bottom:20px;
+                                                                                                    }
+
+                                                                                                    canvas{
+                                                                                                        width:100%;
+                                                                                                            max-height:500px;
+                                                                                                                background:#2b2b2b;
+                                                                                                                    border-radius:10px;
+                                                                                                                    }
+
+                                                                                                                    .tools{
+                                                                                                                        margin-top:25px;
+                                                                                                                            display:grid;
+                                                                                                                                grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+                                                                                                                                    gap:15px;
+                                                                                                                                    }
+
+                                                                                                                                    .tools button{
+                                                                                                                                        padding:15px;
+                                                                                                                                            border:none;
+                                                                                                                                                border-radius:10px;
+                                                                                                                                                    background:#00bfff;
+                                                                                                                                                        color:white;
+                                                                                                                                                            font-size:16px;
+                                                                                                                                                                cursor:pointer;
+                                                                                                                                                                    transition:0.3s;
+                                                                                                                                                                    }
+
+                                                                                                                                                                    .tools button:hover{
+                                                                                                                                                                        background:#0099cc;
+                                                                                                                                                                        }
